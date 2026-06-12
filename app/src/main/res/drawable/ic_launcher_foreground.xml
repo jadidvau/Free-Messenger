@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Dropshadow layer -->
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M54,20 C36.3,20 22,34.3 22,52 C22,61.5 26.2,70 32.8,75.8 L28,88 L40.8,84.2 C44.8,85.4 49.3,86 54,86 C71.7,86 86,71.7 86,52 C86,34.3 71.7,20 54,20 Z" />
+
+    <!-- Crisp white conversation bubble container -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22 C37.4,22 24,35.4 24,52 C24,60.9 27.9,68.9 34.1,74.4 L29.5,86 L41.6,82.4 C45.4,83.4 49.6,84 54,84 C70.6,84 84,70.6 84,52 C84,35.4 70.6,22 54,22 Z" />
+
+    <!-- Wave center point in blue accent color -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M54,61 A4,4 0 1,1 54,53 A4,4 0 1,1 54,61" />
+        
+    <!-- Outer wave arc in blue accent color -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M43,47 C46.1,43.8 50.1,42 54,42 C57.9,42 61.9,43.8 65,47 L67.8,44.2 C64,40.4 59,38 54,38 C49,38 44,40.4 40.2,44.2 L43,47 Z" />
+
+    <!-- Inner wave arc in blue accent color -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M48.5,52.5 C50,51 52,50 54,50 C56,50 58,51 59.5,52.5 L62.3,49.7 C60.1,47.5 57.1,46 54,46 C50.9,46 47.9,47.5 45.7,49.7 L48.5,52.5 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "WiFi Messenger",
+  "description": "Native Android peer-to-peer offline messenger using Google Nearby Connections API, developed by Jadid Mollik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
